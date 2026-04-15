@@ -1,26 +1,17 @@
-import React from 'react'
-import Hero from '../components/Hero'
-import Feature from '../components/Feature'
-import Testimonial from '../components/Testimonial'
-import Footer from '../components/Footer'
+import React from "react";
+import Hero from "../components/Hero";
+import Feature from "../components/Feature";
+import Testimonial from "../components/Testimonial";
+import Footer from "../components/Footer";
 
 const Home = () => {
-  return (
-    <div>
-   <Hero/>
-   <Feature title="our services" desdcription="we provide best cars.."/>
-   <Testimonial />
-    <Footer/>
+	return (
+		<div>
+			<Hero />
+			<Feature title="our services" desdcription="we provide best cars.." />
+			<Testimonial />
+		</div>
+	);
+};
 
-
-
-
-
-
-
-      
-    </div>
-  )
-}
-
-export default Home
+export default Home;
